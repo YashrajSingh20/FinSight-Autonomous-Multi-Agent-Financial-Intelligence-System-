@@ -1,0 +1,42 @@
+# FinSight — Production Dependencies
+# Install with: pip install -r requirements.txt
+# Note: PyTorch + transformers download is ~2GB, expect 5-10 min on first install
+
+# === LLM & Agent Framework ===
+langchain>=0.3.0
+langchain-anthropic>=0.3.0
+langgraph>=0.2.0
+anthropic>=0.39.0
+
+# === Vector Store & Embeddings ===
+chromadb>=0.5.0
+sentence-transformers>=3.0.0
+
+# === Data Sources ===
+yfinance>=0.2.40
+feedparser>=6.0.11
+requests>=2.31.0
+
+# === ML & Forecasting ===
+prophet>=1.1.5
+scikit-learn>=1.5.0
+pandas>=2.2.0
+numpy>=1.26.0
+
+# === NLP ===
+transformers>=4.44.0
+torch>=2.2.0
+
+# === API & Dashboard ===
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+streamlit>=1.38.0
+
+# === PDF Generation ===
+reportlab>=4.2.0
+
+# === Scheduling ===
+apscheduler>=3.10.0
+
+# === Config ===
+python-dotenv>=1.0.0
